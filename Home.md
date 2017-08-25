@@ -7,7 +7,7 @@ As Usual, there is nothing which can  be started without a `Hello World!`
 
 ## Getting started
 
-[Hello World]()
+[Hello World](https://github.com/Sahil-Gulati/PHPHump/wiki#hello-world)
 
 
 ### Hello world
