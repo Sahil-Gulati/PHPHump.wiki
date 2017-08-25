@@ -8,3 +8,46 @@ As Usual, there is nothing which can  be started without a `Hello World!`
 ## Getting started
 
 [Hello World]()
+
+
+### Hello world
+
+**1.** Create a simple hello world template with name `default.hump.php`
+```html
+<html>
+    <head>
+        <title>My first hump page</title>
+    </head>
+    <body>
+        <div>
+            Hello world!
+        </div>
+    </body>
+</html>
+```
+**2.** Create a file with name `default.php`
+```php
+<?php
+
+define('HUMP_DIR','/path/to/hump/template/folder/');
+/**
+ * Load dependencies via autoloader
+ */
+require_once 'vendor/autoload.php';
+/**
+ * Create class object and path to hump template file
+ */
+$humpObject= new  PHPHump\Hump(HUMP_DIR."default.hump.php");
+/**
+ * Most importantly you should execute and echo out the content
+ * generated via Hump templateing engine
+ */
+echo $humpObject->execute();
+
+```
+
+**Note:**
+
+**1.** Specified filenames are just examples, you can pick anyone.
+
+**2.** Once you execute this `default.php` on your browser you template will be visible.
