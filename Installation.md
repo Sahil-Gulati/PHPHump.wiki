@@ -1,6 +1,6 @@
 # Installation
 
-For installing `PHPHump` on your system you need to have `composer` installed on you system. Once required prerequisites have been installed you can proceed with the installation of `PHPHump`. For installing this you have to move to project directory where you want to use this on command line and just hit.
+For installing `PHPHump` on your system you need to have `composer` installed on your system. Once required prerequisites have been installed you can proceed with the installation of `PHPHump`. For installing this you have to move to project directory where you want to use this on command line and just hit.
 
 `composer require sahil-gulati/phphump`
 
