@@ -1,1 +1,0 @@
-# PHPHump Attributes
