@@ -24,3 +24,5 @@
     <!--- content goes here -->
 </div>
 ```
+
+**Note:** Nested `hump-if` are allowed.
