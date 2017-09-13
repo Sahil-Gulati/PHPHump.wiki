@@ -1,1 +1,2 @@
-my sidebar
+[Hump-if](https://github.com/Sahil-Gulati/PHPHump/blob/master/GuideMDs/HumpIf.md)
+[Hump-loop](https://github.com/Sahil-Gulati/PHPHump/blob/master/GuideMDs/HumpIf.md)
