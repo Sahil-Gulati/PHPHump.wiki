@@ -55,7 +55,7 @@
 </div>
 ```
 
-**Note:** Indefinite values can lead to infinite loop and it will continue till the value of variable given in `hump-loop` comes to `0`
+**Note:** Indefinite values can lead to infinite loop and it will continue till the value of variable given in `hump-loop` comes to `0`<br/>
 **Note:** Nested `hump-while` are allowed.
 
 ## hump-attribute
