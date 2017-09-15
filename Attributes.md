@@ -26,3 +26,49 @@
 ```
 
 **Note:** Nested `hump-if` are allowed.
+
+## hump-loop
+
+`hump-loop` Loop, which is also an important language module on which we are completely dependent in most cases, when a required work is to be done number of times. Syntax is as follows:
+
+```HTML
+<div hump-loop="variableName as value"> <!--- this div will also be repeated-->
+        <!--- content goes here -->
+</div> 
+<div hump-loop="variableName as key -> value"> <!--- this div will also be repeated-->
+        <!--- content goes here -->
+</div>  
+```
+
+**Note:** Nested `hump-loop` are allowed.
+
+## hump-while
+
+`hump-while` While, which is also an important language module which can be used to repeat a given computation number of times. This module comes with an attribute `counter-type` on the basis of which we decrements and increments a counter. Using wrong values inside` hump-while` attribute and `counter-type` can lead to to generating of infinite-loop. Syntax is as follows:
+
+```HTML
+<div hump-while="variableName" counter-type="decr"> <!--- this div will also be repeated-->
+        <!--- content goes here -->
+</div> 
+<div hump-while="variableName" counter-type="incr"> <!--- this div will also be repeated-->
+        <!--- content goes here -->
+</div>
+```
+
+**Note:** Indefinite values can lead to infinite loop and it will continue till the value of variable given in `hump-loop` comes to `0`
+**Note:** Nested `hump-while` are allowed.
+
+## hump-attribute
+
+`hump-attribute` is not something related to a programming language. Usually we met some of the computation in `PHP` where we input tags attribute from `PHP`. Now it will more easy to have such things with `hump-attribute` in which we input an array, where `key` will be the name of the attribute and `value` will be the value of attribute. Its syntax is as follows.
+
+```HTML
+<div hump-attribute="someArrayOfAttributes">  <!--- hump-attribute value can be static -->
+    <!-- Content goes here -->
+</div> 
+<div hump-attribute="#[someVariable]#">  <!--- hump-attribute value can be dynamic -->
+    <!-- Content goes here -->
+</div>
+```
+
+**Note:** `hump-attribute` has internal processing which will keep on rejecting keys and values on empty.
