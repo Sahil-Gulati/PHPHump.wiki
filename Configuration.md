@@ -41,6 +41,14 @@ There are number of configurable options:
 "deadlock_period" : 2
 ```
 
+**5.** `global_include` This is another very powerful option in case when you want to execute/require/include some files which will `require`d globally throughout the app.
+
+```json
+"global_include":[
+        "/path/to/file1.php",
+        "/path/to/file2.php",
+    ]
+```
 
 **Sample configuration:**
 
