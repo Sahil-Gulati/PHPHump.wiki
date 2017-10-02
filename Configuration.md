@@ -48,7 +48,7 @@ There are number of configurable options:
 {
     "ignore":{
         "tags":{
-            "starts_with": ["<!","<hr","<br","<input"]
+            "starts_with": ["<hr","<br","<input"]
         }
     },
     "debug_errors":true,
